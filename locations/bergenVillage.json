@@ -80,8 +80,7 @@
                             "questShuffle"
                         ],
                         "access_rules": [
-                            "$newLock|3235824077|thiefKey, $mine_1, eleHeat, $TheLegendaryBunny, BT-bunny",
-                            "$newLock|3235824077|thiefKey, $mine_1, mineKey:1, $TheLegendaryBunny, BT-bunny"
+                            "$newLock|3235824077|thiefKey, $PushingBases"
                         ],
                         "item_count": 1
                     }
