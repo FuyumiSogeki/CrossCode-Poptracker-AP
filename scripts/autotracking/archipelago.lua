@@ -698,10 +698,16 @@ function retrieved(key, value)
             Tracker:UiHint("ActivateTab", CURRENT_ROOM)
     
             if REGION_MAPPING[Region] then
+                if splitedArea[2] == "lab" then
+                     Tracker:UiHint("ActivateTab", "Dungeons")
+                     Tracker:UiHint("ActivateTab", "Facility X")
+                end
+                
                 CURRENT_ROOM = REGION_MAPPING[Region]
                 if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
                     print("Region %s", CURRENT_ROOM)
                 end
+
                 Tracker:UiHint("ActivateTab", CURRENT_ROOM)
     
                 if DUNGEON_MAPPING[Floor] then

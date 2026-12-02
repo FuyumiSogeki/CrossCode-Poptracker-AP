@@ -46,7 +46,8 @@ REGION_MAPPING =
     ["wave-dng"] = "So'najiz Temple",
     ["shock-dng"] = "Zir'vitar Temple",
     ["tree-dng"] = "Grand Krys'kajo",
-    ["final-dng"] = "Ku'lero Temple"
+    ["final-dng"] = "Ku'lero Temple",
+    ["lab"] = "Facility X"
 }
 
 DUNGEON_MAPPING =
