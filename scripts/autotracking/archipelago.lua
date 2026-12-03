@@ -591,9 +591,19 @@ function onSetReply(key, value, old_value)
             print(string.format("split is done: %s", dump_table(splitedArea)))
         end
 
+        
+        if splitedArea[2] == "lab" then
+            splitedArea[1] = "lab"
+        end
+
         Overworld = splitedArea[1]
         Region = splitedArea[1]
         Floor = splitedArea[1] .. "." .. splitedArea[2]
+        
+        if Floor == "jungle-city.entrance" then
+            Overworld = "jungle"
+            Region = "jungle"
+        end
 
         if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
             print(string.format("area splited: overworld is %s, region is %s, floor is %s", Overworld, Region, Floor))
@@ -682,9 +692,18 @@ function retrieved(key, value)
             print(string.format("split is done: %s", dump_table(splitedArea)))
         end
 
+        if splitedArea[2] == "lab" then
+            splitedArea[1] = "lab"
+        end
+
         Overworld = splitedArea[1]
         Region = splitedArea[1]
         Floor = splitedArea[1] .. "." .. splitedArea[2]
+
+        if Floor == "jungle-city.entrance" then
+            Overworld = "jungle"
+            Region = "jungle"
+        end
 
         if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
             print(string.format("area splited: overworld is %s, region is %s, floor is %s", Overworld, Region, Floor))
@@ -697,12 +716,7 @@ function retrieved(key, value)
             end
             Tracker:UiHint("ActivateTab", CURRENT_ROOM)
     
-            if REGION_MAPPING[Region] then
-                if splitedArea[2] == "lab" then
-                     Tracker:UiHint("ActivateTab", "Dungeons")
-                     Tracker:UiHint("ActivateTab", "Facility X")
-                end
-                
+            if REGION_MAPPING[Region] then                
                 CURRENT_ROOM = REGION_MAPPING[Region]
                 if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
                     print("Region %s", CURRENT_ROOM)

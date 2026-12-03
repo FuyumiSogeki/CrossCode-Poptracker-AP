@@ -22,7 +22,8 @@ OVERWORLD_MAPPING =
     ["wave-dng"] = "Dungeons",
     ["shock-dng"] = "Dungeons",
     ["tree-dng"] = "Dungeons",
-    ["final-dng"] = "Dungeons"
+    ["final-dng"] = "Dungeons",
+    ["lab"] = "Dungeons"
 }
 
 REGION_MAPPING =
