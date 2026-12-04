@@ -3951,7 +3951,7 @@ function SwitchInAltitude()
 end
 
 function OutOfTheBox()
-  return trail() and has("meteorShade") and has("eleHeat") and has("eleShock")
+  return trail() and has("meteorShade") and has("eleHeat") and has("eleShock") and has("eleCold") and has("eleWave")
 end
 
 function BestInTheWest()
