@@ -25,7 +25,7 @@
         - Add Heat and Cold requirement for "Chase Hologram Frobbit" quest
         - Changed logic for "Omni Gliders Basement" chest to the same logic as "Pushing a Base" quest
         - Add any element requirement for "Wave" location
-        - Made Kulero GF.L and Kulero GF.R one ways
+        - Made all dungeon regions one ways
         
 0.9.8
 

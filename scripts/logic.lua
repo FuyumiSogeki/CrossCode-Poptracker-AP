@@ -136,30 +136,23 @@ LOC_LOGIC = {
   ["bergen"] = {
     {From="trail", Cond=function() return true end},
     {From="harbor", Cond=function() return has("leafShade") and has("settingsRhombusHubOpen") end},
-    {From="mine_1", Cond=function() return has("minePass") end},
     {From="valley", Cond=function() return has("leafShade") and has("iceShade") end},
   },
 
   ["mine_1"] = {
     {From="bergen", Cond=function() return has("minePass") end},
-    {From="mine_2", Cond=function() return mineKeyTotal(1) end},
-    {From="mine_8", Cond=function() return has("mineMaster") end},
   },
 
   ["mine_2"] = {
     {From="mine_1", Cond=function() return mineKeyTotal(1) end},
-    {From="mine_3", Cond=function() return mineKeyTotal(2) end},
   },
 
   ["mine_3"] = {
     {From="mine_2", Cond=function() return mineKeyTotal(2) end},
-    {From="mine_4", Cond=function() return mineKeyTotal(3) end},
   },
 
   ["mine_4"] = {
     {From="mine_3", Cond=function() return mineKeyTotal(3) end},
-    {From="mine_5", Cond=function() return mineKeyTotal(5) end},
-    {From="mine_6", Cond=function() return has("eleHeat") end},
   },
 
   ["mine_5"] = {
@@ -168,7 +161,6 @@ LOC_LOGIC = {
 
   ["mine_6"] = {
     {From="mine_4", Cond=function() return has("eleHeat") end},
-    {From="mine_7", Cond=function() return mineKeyTotal(5) end},
   },
 
   ["mine_7"] = {
@@ -182,7 +174,6 @@ LOC_LOGIC = {
   ["valley"] = {
     {From="bergen", Cond=function() return has("leafShade") and has("iceShade") end},
     {From="bakii", Cond=function() return true end},
-    {From="fajro_1", Cond=function() return has("sandShade") end},
   },
 
   ["bakii"] = {
@@ -192,13 +183,10 @@ LOC_LOGIC = {
 
   ["fajro_1"] = {
     {From="valley", Cond=function() return has("sandShade") end},
-    {From="fajro_2", Cond=function() return fajroKeyTotal(1) and has("eleHeat") end},
-    {From="fajro_5", Cond=function() return has("eleCold") end},
   },
 
   ["fajro_2"] = {
     {From="fajro_1", Cond=function() return fajroKeyTotal(1) and has("eleHeat") end},
-    {From="fajro_3", Cond=function() return fajroKeyTotal(3) end},
   },
 
   ["fajro_3"] = {
@@ -207,13 +195,10 @@ LOC_LOGIC = {
 
   ["fajro_5"] = {
     {From="fajro_1", Cond=function() return has("eleCold") end},
-    {From="fajro_6", Cond=function() return has("whiteKey") end},
   },
 
   ["fajro_6"] = {
     {From="fajro_5", Cond=function() return has("whiteKey") end},
-    {From="fajro_7", Cond=function() return has("eleHeat") end},
-    {From="fajro_8", Cond=function() return has("fajroMaster") end},
   },
 
   ["fajro_7"] = {
@@ -260,19 +245,16 @@ LOC_LOGIC = {
   ["garden_west"] = {
     {From="garden", Cond=function() return has("gaiaOpen") or (has("gaiaClosed") and has("gaiaWest")) end},
     {From="garden_grove", Cond=function() return (not has("settingsGaiaGardenFullClose")) or (has("settingsGaiaGardenFullClose") and has("dropShade")) end},
-    {From="sonajiz_1", Cond=function() return sonajizKeyTotal(1) and anyElement() end},
   },
 
   ["garden_east"] = {
     {From="garden", Cond=function() return has("gaiaOpen") or (has("gaiaClosed") and has("gaiaEast")) end},
     {From="garden_infested", Cond=function() return (not has("settingsGaiaGardenFullClose")) or (has("settingsGaiaGardenFullClose") and has("boltShade")) end},
-    {From="zirvitar_1", Cond=function() return zirvitarKeyTotal(2) and anyElement() end},
   },
 
   ["garden_mid"] = {
     {From="garden", Cond=function() return has("gaiaOpen") or (has("gaiaClosed") and (has("gaiaEast") or has("gaiaWest"))) end},
-    {From="kajo_1", Cond=function() return has("dropShade") and has("boltShade") and has("eleShock") and has("eleWave") end},
-  },
+ },
 
   ["garden_grove"] = {
     {From="garden_west", Cond=function() return (not has("settingsGaiaGardenFullClose")) or (has("settingsGaiaGardenFullClose") and has("dropShade")) end},
@@ -284,7 +266,6 @@ LOC_LOGIC = {
 
   ["zirvitar_1"] = {
     {From="garden_east", Cond=function() return zirvitarKeyTotal(2) and anyElement() end},
-    {From="zirvitar_2", Cond=function() return has("eleWave") end},
   },
 
   ["zirvitar_2"] = {
@@ -293,17 +274,14 @@ LOC_LOGIC = {
 
   ["sonajiz_1"] = {
     {From="garden_west", Cond=function() return sonajizKeyTotal(1) and anyElement() end},
-    {From="sonajiz_2", Cond=function() return sonajizKeyTotal(3) end},
   },
 
   ["sonajiz_2"] = {
     {From="sonajiz_1", Cond=function() return sonajizKeyTotal(3) end},
-    {From="sonajiz_3", Cond=function() return sonajizKeyTotal(4) and has("radiantKey") end},
   },
 
   ["sonajiz_3"] = {
     {From="sonajiz_2", Cond=function() return sonajizKeyTotal(4) and has("radiantKey") end},
-    {From="sonajiz_4", Cond=function() return has("eleShock") end},
   },
 
   ["sonajiz_4"] = {
@@ -312,8 +290,6 @@ LOC_LOGIC = {
 
   ["kajo_1"] = {
     {From="garden_mid", Cond=function() return has("dropShade") and has("boltShade") and has("eleShock") and has("eleWave") end},
-    {From="kajo_2", Cond=function() return kryskajoKeyTotal(2) end},
-    {From="kajo_3", Cond=function() return has("kryskajoMaster") end},
   },
 
   ["kajo_2"] = {
@@ -334,7 +310,6 @@ LOC_LOGIC = {
 
   ["ridge_north"] = {
     {From="ridge", Cond=function() return has("meteorShade") end},
-    {From="dlc_kulero_entry", Cond=function() return has("ancientShade") end},
   },
 
   ["wasteland"] = {
@@ -351,11 +326,6 @@ LOC_LOGIC = {
 
   ["dlc_kulero_entry"] = {
     {From="ridge_north", Cond=function() return has("ancientShade") end},
-    {From="dlc_kulero_entry_1F", Cond=function() return kuleroKeyTotal(3) and has("eleWave") end},
-    {From="dlc_kulero_entry_1L", Cond=function() return kuleroKeyTotal(3) end},
-    {From="dlc_kulero_entry_1R", Cond=function() return (kuleroKeyTotal(2) and has("eleWave")) or kuleroKeyTotal(3) end},
-    {From="dlc_kulero_GF_R", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") end},
-    {From="dlc_kulero_GF_L", Cond=function() return has("eleHeat") and has("eleCold") and has("eleWave") end},
   },
 
   ["dlc_kulero_entry_1F"] = {
@@ -381,16 +351,10 @@ LOC_LOGIC = {
   ["dlc_kulero_main"] = {
     {From="dlc_kulero_GF_R", Cond=function() return true end},
     {From="dlc_kulero_GF_L", Cond=function() return true end},
-    {From="dlc_kulero_B2_R", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") end},
-    {From="dlc_kulero_B2_L", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") and has("eleWave") end},
-    {From="dlc_kulero_B3_L", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") end},
-    {From="dlc_kulero_B3_R", Cond=function() return has("eleWave") and has("eleShock") end},
-    {From="dlc_kulero_boss", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") and has("eleWave") and kuleroKeyTotal(3) end},
   },
 
   ["dlc_kulero_B2_R"] = {
     {From="dlc_kulero_main", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") end},
-    {From="dlc_kulero_B2_R_1", Cond=function() return has("eleWave") end},
   },
 
   ["dlc_kulero_B2_R_1"] = {
@@ -399,7 +363,6 @@ LOC_LOGIC = {
 
   ["dlc_kulero_B2_L"] = {
     {From="dlc_kulero_main", Cond=function() return has("eleHeat") and has("eleCold") and has("eleShock") and has("eleWave") end},
-    {From="dlc_kulero_B2_L", Cond=function() return kuleroKeyTotal(3) end},
   },
 
   ["dlc_kulero_B2_L_1"] = {
