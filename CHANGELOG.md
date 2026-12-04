@@ -1,6 +1,6 @@
 # Changelog
 
-0.10.0
+0.10.2
 
     Layout
         - Slightly increase "Items" icons size
