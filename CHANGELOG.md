@@ -1,5 +1,11 @@
 # Changelog
 
+0.10.3.1
+
+    Logic
+        - Add East Gaia's Garden access requirement for "Trailblazing Defeat" quest
+        - Change East Gaia's Garden access requirement to Infested Gaia's Garden access for "Trailblazing Collect" quest
+
 0.10.3
 
     Layout

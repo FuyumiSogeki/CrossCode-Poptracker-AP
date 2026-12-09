@@ -3728,11 +3728,11 @@ function TrailblazingGarden()
 end
 
 function TrailblazingCollectGarden()
-  return garden_west() and garden_east()
+  return garden_west() and garden_infested()
 end
 
 function TrailblazingDefeatGarden()
-  return garden_west()
+  return garden_west() and garden_east()
 end
 
 function TrailblazingLandmarkGarden()
